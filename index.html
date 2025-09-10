@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <heading id="heading">
+      <h1><i id="fa-solid fa-sack-dollar"></i>💰Income Expence Tracker</h1>
+    </heading>
+    <div id="main-container">
+      <div id="container">
+        <div id="summary">
+          <div id="summary-1">
+            <div id="summary-2">
+              Total Income: ₹<span id="total-income">0</span>
+            </div>
+
+            <div id="summary-3">
+              Total Expense: ₹<span id="total-expence">0</span>
+            </div>
+
+            <div id="summary-4">
+              Net Balance: ₹<span id="net-balance">0</span>
+            </div>
+          </div>
+          <br /><br /><br /><br /><br /><br /><br />
+          <form id="entry-form">
+            <div id="input">
+              <div id="description">
+                <h3 id="h3">ADD NEW ENTRY:</h3>
+                <br />
+                <label
+                  >Description:
+                  <input
+                    id="Description1"
+                    type="text"
+                    placeholder="Enter your description eg, Salary,shopping,rent"
+                    title="Enter Description"
+                    required
+                  />
+                </label>
+              </div>
+              <div id="amount">
+                <label
+                  >Amount:
+
+                  <input
+                    id="amount1"
+                    type="number"
+                    placeholder="Enter your amount eg,.100,200"
+                    title="Enter Number"
+                    required
+                  />
+                </label>
+              </div>
+
+              <span id="types">Types:-</span>
+              <select id="types1">
+                <option>Expense</option>
+                <option>Income</option>
+              </select>
+              <br /><br />
+
+              <div id="button-1">
+                <span> <button id="button-Add">Add</button></span>
+                <span> <button id="button-reset">Reset</button></span>
+              </div>
+            </div>
+            <ul id="entry-list"></ul>
+
+            <br />
+            <br />
+            <br />
+            <br />
+
+            <div id="filters">
+              <h3>Filter:</h3>
+              <label>
+                <input type="radio" name="filter" value="all" />
+                All
+              </label>
+              <label>
+                <input type="radio" name="filter" value="income" />
+                Income
+              </label>
+
+              <label>
+                <input type="radio" name="filter" value="expense" />
+                Expense
+              </label>
+            </div>
+          </form>
+
+          <footer id="footer">
+            <div>
+              <h3 id="footer"></h3>
+            </div>
+          </footer>
+        </div>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
